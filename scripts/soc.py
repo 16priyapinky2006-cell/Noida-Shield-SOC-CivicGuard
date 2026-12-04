@@ -75,7 +75,7 @@ page = f"""<meta charset=utf-8><title>NoidaShield SOC</title><style>
 body{{font-family:'DejaVu Sans',sans-serif;color:#dbeafe;margin:0;padding:28px 40px;background-color:#050b18;
 background-image:linear-gradient(#0e2a4a55 1px,transparent 1px),linear-gradient(90deg,#0e2a4a55 1px,transparent 1px);background-size:32px 32px}}
 h1{{margin:0;padding:20px 24px;border:1px solid #1d4ed8;border-left:8px solid #38bdf8;border-radius:10px;background:linear-gradient(90deg,#0b2a5b,#071226);letter-spacing:1px}}
-h1:before{{content:"\\1F6E1  "}}h2{{color:#38bdf8;font-size:17px;text-transform:uppercase;letter-spacing:2px;margin:22px 0 8px}}
+h2{{color:#38bdf8;font-size:17px;text-transform:uppercase;letter-spacing:2px;margin:22px 0 8px}}
 p{{color:#7dd3fc}}p:after{{content:"  |  BLUE TEAM: Detection and Response";font-weight:bold}}
 .c{{display:inline-block;min-width:150px;background:#0a1730;border:1px solid #1d4ed8;border-top:4px solid #38bdf8;padding:14px 22px;margin:0 12px 8px 0;border-radius:10px;box-shadow:0 0 18px #1d4ed855}}
 .c b{{display:block;font-size:34px;color:#38bdf8}}
