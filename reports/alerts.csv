@@ -1,0 +1,9 @@
+time,rule,severity,mitre,name,source,evidence
+2026-12-03 10:12:35,R1,High,T1110,SSH brute force,203.0.113.45,Dec  3 10:12:35 egov-srv sshd[4349]: Failed password for operator1 from 203.0.113.45 port 37447 ssh2
+2026-12-03 10:14:10,R2,Critical,T1078,Login success after brute force,203.0.113.45,Dec  3 10:14:10 egov-srv sshd[7029]: Accepted password for operator1 from 203.0.113.45 port 47519 ssh2
+2026-12-03 10:17:05,R3,High,T1548.003,Root shell through sudo,-,Dec  3 10:17:05 egov-srv sudo: operator1 : TTY=pts/1 ; PWD=/home/operator1 ; USER=root ; COMMAND=/bin/bash
+2026-12-03 10:19:20,R4,High,T1136.001,New local account,-,"Dec  3 10:19:20 egov-srv useradd[4321]: new user: name=svc_backup, UID=1005, GID=1005, home=/home/svc_backup, shell=/bin/bash"
+2026-12-03 10:22:00,R7,Medium,T1078,Login from outside office network,203.0.113.45,"{""timestamp"": ""2026-12-03T10:22:00+05:30"", ""computer"": ""WIN-RECORDS"", ""event_id"": ""4624"", ""user"": ""operator1"", ""src_ip"": ""203.0.113.45"", ""command"": ""-""}"
+2026-12-03 10:23:15,R5,Critical,T1059.001,Encoded PowerShell,203.0.113.45,"{""timestamp"": ""2026-12-03T10:23:15+05:30"", ""computer"": ""WIN-RECORDS"", ""event_id"": ""4104"", ""user"": ""operator1"", ""src_ip"": ""203.0.113.45"", ""command"": ""powershell.exe -NoP -EncodedCommand VwByAGkAdABlAC0ASABvAHMAdAAgAGwAYQBiAC0AdABlAHMAdAA=""}"
+2026-12-03 10:26:24,R6,Critical,T1030,Bulk document download,203.0.113.45,"203.0.113.45 - - [03/Dec/2026:10:26:24 +0530] ""GET /documents/export?batch=4 HTTP/1.1"" 200 47131724 ""-"" ""Mozilla/5.0"""
+2026-12-03 10:27:30,R8,Critical,T1048,Large outbound transfer,203.0.113.45,Dec  3 10:27:30 egov-fw kernel: ALLOW SRC=10.0.0.5 DST=203.0.113.45 DPT=443 BYTES=250000000
