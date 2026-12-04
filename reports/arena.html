@@ -1,0 +1,10 @@
+<meta charset=utf-8><title>Red vs Blue</title><style>
+body{font-family:sans-serif;background:#0b1020;color:#e5e7eb;padding:32px;max-width:1000px;margin:auto}
+.team{display:inline-block;width:42%;padding:18px;border-radius:12px;margin-right:2%;vertical-align:top}
+.r{background:#3f0d16;border:2px solid #ef4444}.b{background:#0c2347;border:2px solid #3b82f6}
+table{width:100%;border-collapse:collapse;margin-top:28px}td,th{padding:14px;border:1px solid #334155;text-align:left}
+.ok{background:#14532d;font-weight:bold}.no{background:#7f1d1d;font-weight:bold}</style>
+<h1>NoidaShield: Red Team vs Blue Team</h1><p>Analyst: Priyadharshini V | Safe simulation on synthetic logs</p>
+<div class="team r"><h2>Red Team</h2>Changes how the password guessing looks: fast, slow, or spread over many IPs.</div>
+<div class="team b"><h2>Blue Team</h2>Original rules R1 and R2, plus improved rule R9 that counts failures per account.</div>
+<table><tr><th>Attack</th><th>R1 per IP</th><th>R2 success after R1</th><th>R9 per account (new)</th></tr><tr><td>Round 1: Loud brute force</td><td class=ok>DETECTED</td><td class=ok>DETECTED</td><td class=ok>DETECTED</td></tr><tr><td>Round 2: Slow brute force</td><td class=no>EVADED</td><td class=no>EVADED</td><td class=ok>DETECTED</td></tr><tr><td>Round 3: Many-IP brute force</td><td class=no>EVADED</td><td class=no>EVADED</td><td class=ok>DETECTED</td></tr></table>
