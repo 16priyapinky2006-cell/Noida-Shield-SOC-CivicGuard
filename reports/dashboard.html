@@ -1,9 +1,15 @@
 <meta charset=utf-8><title>NoidaShield SOC</title><style>
-body{font-family:sans-serif;background:#0f172a;color:#e2e8f0;padding:24px}
-.c{display:inline-block;background:#1e293b;padding:16px 28px;margin:0 8px 8px 0;border-radius:8px}
-.c b{display:block;font-size:30px;color:#38bdf8}
-table{border-collapse:collapse;margin-bottom:24px}td,th{border:1px solid #334155;padding:6px 12px;text-align:left}
-</style><h1>NoidaShield SOC Dashboard</h1><p>Analyst: Priyadharshini V | Synthetic lab data</p><div class=c><b>8</b>Total alerts</div><div class=c><b>3</b>High</div><div class=c><b>4</b>Critical</div><div class=c><b>1</b>Medium</div>
+body{font-family:'DejaVu Sans',sans-serif;color:#dbeafe;margin:0;padding:28px 40px;background-color:#050b18;
+background-image:linear-gradient(#0e2a4a55 1px,transparent 1px),linear-gradient(90deg,#0e2a4a55 1px,transparent 1px);background-size:32px 32px}
+h1{margin:0;padding:20px 24px;border:1px solid #1d4ed8;border-left:8px solid #38bdf8;border-radius:10px;background:linear-gradient(90deg,#0b2a5b,#071226);letter-spacing:1px}
+h1:before{content:"\1F6E1  "}h2{color:#38bdf8;font-size:17px;text-transform:uppercase;letter-spacing:2px;margin:22px 0 8px}
+p{color:#7dd3fc}p:after{content:"  |  BLUE TEAM: Detection and Response";font-weight:bold}
+.c{display:inline-block;min-width:150px;background:#0a1730;border:1px solid #1d4ed8;border-top:4px solid #38bdf8;padding:14px 22px;margin:0 12px 8px 0;border-radius:10px;box-shadow:0 0 18px #1d4ed855}
+.c b{display:block;font-size:34px;color:#38bdf8}
+table{border-collapse:collapse;min-width:380px;background:#081226}
+th{background:#0b2a5b;color:#7dd3fc}td,th{border:1px solid #1e3a8a;padding:7px 16px;text-align:left}
+tr:nth-child(even) td{background:#0c1a36}
+</style><h1>NoidaShield Security Operations Centre</h1><p>Analyst: Priyadharshini V | Synthetic lab data</p><div class=c><b>8</b>Total alerts</div><div class=c><b>3</b>High</div><div class=c><b>4</b>Critical</div><div class=c><b>1</b>Medium</div>
 <h2>Severity</h2><table><tr><th>Severity</th><th>Count</th></tr><tr><td>Critical</td><td>4</td></tr><tr><td>High</td><td>3</td></tr><tr><td>Medium</td><td>1</td></tr></table>
 <h2>Top sources</h2><table><tr><th>Source IP</th><th>Alerts</th></tr><tr><td>203.0.113.45</td><td>6</td></tr></table>
 <h2>Timeline</h2><table><tr><th>Time</th><th>Rule</th><th>Severity</th><th>MITRE</th><th>Alert</th><th>Source</th></tr><tr><td>2026-12-03 10:12:35</td><td>R1</td><td>High</td><td>T1110</td><td>SSH brute force</td><td>203.0.113.45</td></tr><tr><td>2026-12-03 10:14:10</td><td>R2</td><td>Critical</td><td>T1078</td><td>Login success after brute force</td><td>203.0.113.45</td></tr><tr><td>2026-12-03 10:17:05</td><td>R3</td><td>High</td><td>T1548.003</td><td>Root shell through sudo</td><td>-</td></tr><tr><td>2026-12-03 10:19:20</td><td>R4</td><td>High</td><td>T1136.001</td><td>New local account</td><td>-</td></tr><tr><td>2026-12-03 10:22:00</td><td>R7</td><td>Medium</td><td>T1078</td><td>Login from outside office network</td><td>203.0.113.45</td></tr><tr><td>2026-12-03 10:23:15</td><td>R5</td><td>Critical</td><td>T1059.001</td><td>Encoded PowerShell</td><td>203.0.113.45</td></tr><tr><td>2026-12-03 10:26:24</td><td>R6</td><td>Critical</td><td>T1030</td><td>Bulk document download</td><td>203.0.113.45</td></tr><tr><td>2026-12-03 10:27:30</td><td>R8</td><td>Critical</td><td>T1048</td><td>Large outbound transfer</td><td>203.0.113.45</td></tr></table>

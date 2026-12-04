@@ -72,11 +72,17 @@ sev = Counter(a["severity"] for a in alerts)
 top = Counter(a["source"] for a in alerts if a["source"] != "-")
 cards = "".join(f"<div class=c><b>{v}</b>{k}</div>" for k, v in [("Total alerts", len(alerts)), *sev.items()])
 page = f"""<meta charset=utf-8><title>NoidaShield SOC</title><style>
-body{{font-family:sans-serif;background:#0f172a;color:#e2e8f0;padding:24px}}
-.c{{display:inline-block;background:#1e293b;padding:16px 28px;margin:0 8px 8px 0;border-radius:8px}}
-.c b{{display:block;font-size:30px;color:#38bdf8}}
-table{{border-collapse:collapse;margin-bottom:24px}}td,th{{border:1px solid #334155;padding:6px 12px;text-align:left}}
-</style><h1>NoidaShield SOC Dashboard</h1><p>Analyst: Priyadharshini V | Synthetic lab data</p>{cards}
+body{{font-family:'DejaVu Sans',sans-serif;color:#dbeafe;margin:0;padding:28px 40px;background-color:#050b18;
+background-image:linear-gradient(#0e2a4a55 1px,transparent 1px),linear-gradient(90deg,#0e2a4a55 1px,transparent 1px);background-size:32px 32px}}
+h1{{margin:0;padding:20px 24px;border:1px solid #1d4ed8;border-left:8px solid #38bdf8;border-radius:10px;background:linear-gradient(90deg,#0b2a5b,#071226);letter-spacing:1px}}
+h1:before{{content:"\\1F6E1  "}}h2{{color:#38bdf8;font-size:17px;text-transform:uppercase;letter-spacing:2px;margin:22px 0 8px}}
+p{{color:#7dd3fc}}p:after{{content:"  |  BLUE TEAM: Detection and Response";font-weight:bold}}
+.c{{display:inline-block;min-width:150px;background:#0a1730;border:1px solid #1d4ed8;border-top:4px solid #38bdf8;padding:14px 22px;margin:0 12px 8px 0;border-radius:10px;box-shadow:0 0 18px #1d4ed855}}
+.c b{{display:block;font-size:34px;color:#38bdf8}}
+table{{border-collapse:collapse;min-width:380px;background:#081226}}
+th{{background:#0b2a5b;color:#7dd3fc}}td,th{{border:1px solid #1e3a8a;padding:7px 16px;text-align:left}}
+tr:nth-child(even) td{{background:#0c1a36}}
+</style><h1>NoidaShield Security Operations Centre</h1><p>Analyst: Priyadharshini V | Synthetic lab data</p>{cards}
 <h2>Severity</h2>{table(["Severity","Count"], sev.most_common())}
 <h2>Top sources</h2>{table(["Source IP","Alerts"], top.most_common(5))}
 <h2>Timeline</h2>{table(["Time","Rule","Severity","MITRE","Alert","Source"], [list(a.values())[:6] for a in alerts])}"""
